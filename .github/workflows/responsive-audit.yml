@@ -5,6 +5,7 @@ on:
     branches:
       - main
       - staging
+      - stefan
 
 permissions:
   contents: read
