@@ -5,13 +5,14 @@ on:
     branches:
       - main
       - staging
+      - stefan
 
 permissions:
   contents: read
 
 jobs:
   responsive-audit:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 20
 
     steps:

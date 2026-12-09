@@ -7,9 +7,7 @@
   min-height: 100vh;
   display: flex;
   flex-direction: column;
-  background:
-    url('/brand/login-bg.png') center top / cover no-repeat,
-    var(--av-color-surface-page, #f7f8fa);
+  background: #2563eb;
 }
 
 .login-main {
